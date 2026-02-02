@@ -7,7 +7,9 @@ BEV-TerrainSeg will be released here after paper publication.
 # Demo
 
 ## SemanticKITTI
-![](https://github.com/sy12337/BEV-TerrainSeg/raw/master/demo/bev_vis_kitti-2200-2700-5.gif)
+<p align="center">
+  <img src="https://github.com/sy12337/BEV-TerrainSeg/raw/master/demo/bev_vis_kitti-2200-2700-5.gif" width="94%" />
+</p>
 
 ## RELLIS-3D
 <p align="center">
