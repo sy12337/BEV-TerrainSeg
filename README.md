@@ -1,1 +1,20 @@
-# SemanticKITTI
+# BEV-TerrainSeg
+A Bird’s-Eye View terrain semantic segmentation framework via multi-stage Camera and LiDAR fusion
+
+# Preview
+BEV-TerrainSeg will be released here after paper publication.
+
+# Demo
+
+## SemanticKITTI
+![](https://github.com/sy12337/BEV-TerrainSeg/raw/master/demo/bev_vis_kitti-2200-2700-5.gif)
+
+## RELLIS-3D（4class）
+![](https://github.com/sy12337/BEV-TerrainSeg/raw/master/demo/bev_vis_rellis5c-350-850-5.gif)
+
+## RELLIS-3D（6class）
+![](https://github.com/sy12337/BEV-TerrainSeg/raw/master/demo/bev_vis_rellis7c-1150-1650-5.gif)
+
+## KITTI-360
+![](https://github.com/sy12337/BEV-TerrainSeg/raw/master/demo/bev_vis_kitti360-1100-1600-5.gif)
+
