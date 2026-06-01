@@ -1,5 +1,5 @@
 # BEV-TerrainSeg
-A Bird’s-Eye View terrain semantic segmentation framework via multi-stage Camera and LiDAR fusion
+Restoring Perspective-Distorted BEV Representations for Camera-LiDAR Terrain Semantic Segmentation
 
 # Preview
 BEV-TerrainSeg will be released here after paper publication.
